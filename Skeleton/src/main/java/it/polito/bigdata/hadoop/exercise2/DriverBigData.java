@@ -54,7 +54,7 @@ public class DriverBigData extends Configured implements Tool {
     
     // 5. Tipi di chiave/valore emessi dal Mapper
     job.setMapOutputKeyClass(Text.class);           // Change if necessary
-    job.setMapOutputValueClass(IntWritable.class);  // Change if necessary
+    job.setMapOutputValueClass(Text.class);  // Change if necessary
     
     // 6. Configurazione della classe Reducer
     job.setReducerClass(ReducerBigData.class);

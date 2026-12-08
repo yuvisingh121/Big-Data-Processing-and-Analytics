@@ -1,0 +1,10 @@
+App1,SpaceDash,0,Game,PixelForge
+App2,KnightQuest,4.99,Game,PixelForge
+App3,PuzzlePop,0,Game,PixelForge
+App4,ChessMaster,0,Game,BoardLab
+App5,SimTycoon,9.99,Game,BoardLab
+App6,DungeonCore,2.99,Game,BoardLab
+App7,SheetPro,14.99,Office,WorkSuite
+App8,PolitoApp,0,Education,Polito
+App9,BudgetTrack,0,Finance,FinSoft
+App10,ArcadeRush,0,Game,ArcadeX

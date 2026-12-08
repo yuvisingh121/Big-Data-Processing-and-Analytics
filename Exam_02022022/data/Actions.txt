@@ -1,0 +1,10 @@
+User1,App1,2021/05/10-09:15:00,Download
+User1,App1,2021/05/10-09:16:20,Install
+User2,App2,2022/11/03-18:40:12,Download
+User2,App2,2022/11/03-18:45:00,Install
+User2,App2,2023/01/12-12:00:05,Remove
+User3,App3,2023/07/22-14:22:30,Download
+User3,App3,2023/07/22-14:25:10,Install
+User3,App3,2024/02/19-08:10:00,Install
+User4,App8,2024/09/01-17:05:45,Download
+User15,App10,2019/01/01-23:01:15,Install
