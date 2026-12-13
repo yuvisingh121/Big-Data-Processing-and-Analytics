@@ -1,0 +1,4 @@
+ID1,WinterJacket,Clothing,2018/05/10-10:00:00
+ID2,RunningShoes,Footwear,2019/01/15-08:30:00
+ID3,SmartLamp,Electronics,2017/11/20-14:00:00
+ID4,NewTablet,Electronics,2020/02/01-09:00:00
