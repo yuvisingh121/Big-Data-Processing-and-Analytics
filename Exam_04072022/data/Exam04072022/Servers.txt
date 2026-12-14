@@ -1,0 +1,6 @@
+S1,Ubuntu6,SunUltraServer1
+S2,Ubuntu6,DellPowerEdge
+S3,Debian11,HPProLiant
+S4,Debian11,DellPowerEdge
+S5,CentOS7,SunUltraServer1
+S6,RedHat9,LenovoThinkSystem

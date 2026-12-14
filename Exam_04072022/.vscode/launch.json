@@ -1,0 +1,22 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "DriverBigData",
+            "request": "launch",
+            "mainClass": "it.polito.bigdata.hadoop.exercise2.DriverBigData",
+            "projectName": "Exam_04072022",
+            "args": [1, "data/Exam04072022/Patches.txt", "result/res_out_Exam04072022"]      // Fill in the brackets
+        }
+    ]
+}
