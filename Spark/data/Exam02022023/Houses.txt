@@ -1,0 +1,9 @@
+H1,Milan,Italy,45
+H2,Milan,Italy,59
+H3,Naples,Italy,50
+H4,Naples,Italy,55
+H5,Turin,Italy,60
+H6,Berlin,Germany,70
+H7,Munich,Germany,52
+H8,Madrid,Spain,80
+H9,Valencia,Spain,65
