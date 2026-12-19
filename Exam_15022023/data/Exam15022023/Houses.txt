@@ -1,0 +1,4 @@
+H1,Turin,Italy,1970
+H2,Turin,Italy,1985
+H3,Milan,Italy,1965
+H4,Berlin,Germany,2001
