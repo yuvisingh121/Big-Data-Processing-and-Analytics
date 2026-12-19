@@ -1,0 +1,10 @@
+DC1,C1,Turin,Italy,Europe
+DC2,C1,Nice,France,Europe
+DC3,C2,Berlin,Germany,Europe
+DC4,C2,Rome,Italy,Europe
+DC5,C3,New York,United States of America,North America
+DC6,C3,Toronto,Canada,North America
+DC7,C3,Austin,United States of America,North America
+DC8,C4,Tokyo,Japan,Asia
+DC9,C5,Seoul,South Korea,Asia
+DC10,C5,Singapore,Singapore,Asia

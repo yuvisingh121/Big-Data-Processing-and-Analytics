@@ -1,0 +1,5 @@
+C1,PoliCloud,Italy
+C2,EuroSystems,Germany
+C3,Databricks,United States of America
+C4,PacificCompute,Japan
+C5,KoreaGrid,South Korea
