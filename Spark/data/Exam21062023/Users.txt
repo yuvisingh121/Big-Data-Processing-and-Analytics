@@ -1,0 +1,4 @@
+U1,Mario,Rossi,1988/06/01,Business
+U2,Giulia,Bianchi,1992/03/15,Business
+U3,Luca,Verdi,1985/11/20,Free
+U4,Sara,Neri,1990/01/10,Business
