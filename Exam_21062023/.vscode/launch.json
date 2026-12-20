@@ -15,7 +15,7 @@
             "name": "DriverBigData",
             "request": "launch",
             "mainClass": "it.polito.bigdata.hadoop.exercise2.DriverBigData",
-            "projectName": "Exercise2",
+            "projectName": "Exam21062023",
             "args": [1, "data/Exam21062023/Invitations.txt", "results/res_out"]      // Fill in the brackets
         }
     ]
