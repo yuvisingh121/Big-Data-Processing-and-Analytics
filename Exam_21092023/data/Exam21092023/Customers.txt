@@ -1,0 +1,3 @@
+C1,Mario,Rossi,Turin,Italy
+C2,Giulia,Bianchi,Milan,Italy
+C3,Luca,Verdi,Berlin,Germany
