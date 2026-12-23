@@ -1,0 +1,6 @@
+OB1,AlphaSky,45.0,7.6,Italy,Europe,True
+OB2,BetaHill,41.9,12.5,Italy,Europe,True
+OB3,LumiereLab,48.8,2.3,France,Europe,True
+OB4,MistralDome,43.3,5.4,France,Europe,True
+OB5,SolisCam,40.4,-3.7,Spain,Europe,True
+OB6,PolarDish,52.5,13.4,Germany,Europe,False
