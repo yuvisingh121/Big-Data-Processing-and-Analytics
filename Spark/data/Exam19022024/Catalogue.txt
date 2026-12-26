@@ -1,0 +1,4 @@
+IT1,t-shirt-winter,Clothing,True
+IT2,coat-wool,Clothing,True
+IT3,sci-fi-novel,Books,True
+IT4,tennis-racket,Sports,False

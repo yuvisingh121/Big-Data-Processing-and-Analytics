@@ -1,0 +1,4 @@
+User1,Paolo,Garza,Turin,Italy
+User2,Elena,Rossi,Milan,Italy
+User3,Luca,Bianchi,Rome,Italy
+User4,Sara,Verdi,Naples,Italy
