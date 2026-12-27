@@ -1,0 +1,5 @@
+R1,Torino,North
+R2,Torino,Center
+R3,Milano,North
+R4,Roma,South
+R5,Napoli,South

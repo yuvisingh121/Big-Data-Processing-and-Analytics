@@ -1,0 +1,6 @@
+V1,Bus,Torino
+V2,Tram,Torino
+V3,Bus,Milano
+V4,Metro,Milano
+V5,Bus,Roma
+V6,Tram,Napoli
