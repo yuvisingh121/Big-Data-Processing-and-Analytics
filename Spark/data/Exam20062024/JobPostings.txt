@@ -1,0 +1,9 @@
+1,Software Engineer,IT
+2,Data Scientist,FR
+3,Data Scientist,IT
+4,Product Manager,FR
+5,Backend Engineer,DE
+6,QA Engineer,ES
+10,Legacy Architect,IT
+20,Cloud Engineer,IT
+30,Security Analyst,IT
