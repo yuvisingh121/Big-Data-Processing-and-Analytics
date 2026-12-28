@@ -1,0 +1,4 @@
+ID1,Galaxy S24 256GB Black,Smartphone
+ID2,Pixel 9 Pro,Smartphone
+ID3,WH-1000XM5,Audio
+ID4,AirPurifier Mini,Home
