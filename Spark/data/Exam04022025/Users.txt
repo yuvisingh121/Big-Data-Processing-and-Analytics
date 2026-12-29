@@ -1,0 +1,7 @@
+User1000,Mario,Rossi,Italian,Business
+User1001,Anna,Verdi,Italian,free
+User1002,Luca,Bianchi,SanMarino,free
+User1003,Elena,Neri,SanMarino,free
+User1004,Hans,Muller,German,free
+User1005,Claire,Dubois,French,Pro
+User1006,Sofia, Conti,French,free
